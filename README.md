@@ -8,4 +8,6 @@ WindowsでBraveをBrave Originっぽくする
 ## yt-dlp-gui(Python)
 yt-dlpのWindows用GUIツール、yt-dlpとffmpegが必要
 ## PixelResizer(C#)
-無劣化でピクセル画像を拡大するソフト、ビルドに.NETが必要
+無劣化でピクセル画像を拡大する、ビルドに.NETが必要
+## PNG-Circle(Python)
+PNG画像を460x460pxに縮小して円形に切り抜く、GitHubのアイコンに最適
